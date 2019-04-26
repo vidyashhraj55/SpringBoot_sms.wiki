@@ -11,8 +11,8 @@ There are a number of services that provide SMS capabilities, such as Nexmo, Pli
 
 get started with twilio -> signup with free twilio account,website-->https://www.twilio.com
 we will get the 
-**ACCOUNT SID**
-**AUTH TOKEN**
-**TWILIO_NUMBER** 
+*  **ACCOUNT SID**
+*  **AUTH TOKEN**
+* **TWILIO_NUMBER** 
 and mostly it free for some extends.we can use this messaging service for trial purpose.
 
